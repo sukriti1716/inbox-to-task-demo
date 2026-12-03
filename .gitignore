@@ -1,0 +1,9 @@
+/.venv/
+/.venv312/
+/.idea/
+/.env
+/gmail-client*.json
+/gmail-token*.json
+__pycache__/
+*.pyc
+*.iml

@@ -1,0 +1,13 @@
+{
+  "subject": "API migration notes",
+  "messages": [
+    {
+      "id": "m1",
+      "body": "Please share the updated API migration notes by Friday, 27 November 2026. Include the rollback steps."
+    },
+    {
+      "id": "m2",
+      "body": "Monday, 30 November 2026, is fine instead."
+    }
+  ]
+}

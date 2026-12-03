@@ -1,0 +1,13 @@
+{
+  "subject": "Invoice client compatibility before release",
+  "messages": [
+    {
+      "id": "c1",
+      "body": "Please add backward-compatibility checks for the existing invoice lookup client to our release notes by Friday, 4 December 2026. Include successful lookups and validation errors."
+    },
+    {
+      "id": "c2",
+      "body": "Thursday, 3 December 2026, is the confirmed deadline instead."
+    }
+  ]
+}

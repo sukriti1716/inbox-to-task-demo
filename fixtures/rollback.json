@@ -1,0 +1,9 @@
+{
+  "subject": "Rollback instructions for the invoice API release",
+  "messages": [
+    {
+      "id": "r1",
+      "body": "Please add rollback instructions to the release notes by Friday, 4 December 2026. Include the trigger, owner, how to restore traffic, and how to verify recovery."
+    }
+  ]
+}
